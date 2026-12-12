@@ -1,0 +1,10 @@
+# dsh-gigachat-provider bundle layer.
+# Starts the local OpenAI-compatible GigaChat gateway on 127.0.0.1:17801.
+# Credentials come from the environment (GIGACHAT_CLIENT_ID / GIGACHAT_CLIENT_SECRET)
+# or from the `config` block below.
+- insert:
+    - id: gigachat-provider
+      name: 'dsh-gigachat-provider'
+      config:
+        proxyPort: 17801
+        scope: GIGACHAT_API_PERS
