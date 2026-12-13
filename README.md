@@ -95,3 +95,7 @@ curl http://127.0.0.1:17801/health
 ## Лицензия
 
 MIT. Сделано для русскоязычного сообщества DeepSeek Harness.
+
+---
+
+**Смотрите также:** [dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru) — русский Plugin Market для DeepSeek Harness: перевод каталога, русский поиск, словарь и проверка безопасности ([сайт](https://sonnet360.github.io/market-ru/)).
